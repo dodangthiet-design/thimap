@@ -1,0 +1,8 @@
+{
+  "name": "Copy of THIMAP - Di Sản Vĩnh Cửu",
+  "description": "Nền tảng lưu trữ và chuyển giao di sản kỹ thuật số an toàn nhất hành tinh, kết hợp trí tuệ nhân tạo và bảo mật blockchain.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
